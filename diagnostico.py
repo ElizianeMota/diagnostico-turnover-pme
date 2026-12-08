@@ -16,7 +16,6 @@ import re
 import sys
 import unicodedata
 from dataclasses import dataclass, field
-from datetime import date
 from html import escape
 from pathlib import Path
 
@@ -435,7 +434,7 @@ def relatorio_html(d: Diagnostico, empresa: str) -> str:
   footer {{ font-size: 8pt; color: {TEXTO2}; border-top: 1px solid #e3e3e3; padding-top: 6px; margin-top: 8px; }}
 </style></head><body>
 <h1>Diagnóstico de turnover</h1>
-<p class="sub">{escape(empresa)} · últimos 12 meses ({periodo}) · gerado em {date.today().strftime('%d/%m/%Y')}</p>
+<p class="sub">{escape(empresa)} · últimos 12 meses ({periodo})</p>
 
 <div class="kpis">
   <div class="kpi"><b>{len(d.saidas)}</b><span>saídas em 12 meses</span></div>
