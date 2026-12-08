@@ -1,0 +1,3 @@
+id_pessoa,cargo,area,id_gestor,admissao,desligamento,tipo_saida,motivo_categoria,motivo_texto,faixa_salarial,reposicao_custo
+P001,Atendente,Salão,G01,03/2024,08/2025,Pedido de demissão,Jornada e escala,Escala 6x1 pesada aos fins de semana,1600-1900,1500
+P002,Cozinheiro(a),Cozinha,G02,11/2022,,,,,2000-2600,

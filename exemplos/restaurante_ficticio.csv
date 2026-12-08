@@ -1,0 +1,138 @@
+id_pessoa,cargo,area,id_gestor,admissao,desligamento,tipo_saida,motivo_categoria,motivo_texto,faixa_salarial,reposicao_custo
+P001,Atendente de salão,Salão,G03,03/2020,11/2024,Pedido de demissão,Liderança e gestão,,1600-1900,
+P002,Atendente de salão,Salão,G03,06/2021,01/2025,Pedido de demissão,Liderança e gestão,,1600-1900,1500
+P003,Atendente de salão,Salão,G02,08/2020,,,,,1600-1900,
+P004,Atendente de salão,Salão,G03,02/2023,,,,,1600-1900,
+P005,Atendente de salão,Salão,G03,05/2020,04/2024,Pedido de demissão,Liderança e gestão,,1600-1900,
+P006,Atendente de salão,Salão,G03,12/2023,02/2024,Acordo,Não informado,,1600-1900,1500
+P007,Atendente de salão,Salão,G02,07/2023,12/2025,Pedido de demissão,Salário e benefícios,,1600-1900,1500
+P008,Atendente de salão,Salão,G01,02/2022,09/2024,Dispensa sem justa causa,Desempenho,,1600-1900,1500
+P009,Atendente de salão,Salão,G02,02/2021,,,,,1600-1900,
+P010,Atendente de salão,Salão,G02,12/2022,02/2024,Pedido de demissão,Salário e benefícios,,1600-1900,1500
+P011,Atendente de salão,Salão,G03,09/2021,01/2024,Pedido de demissão,Mudança ou motivo pessoal,,1600-1900,1500
+P012,Atendente de salão,Salão,G03,10/2021,07/2025,Dispensa sem justa causa,Desempenho,,1600-1900,1500
+P013,Atendente de salão,Salão,G03,03/2021,02/2024,Pedido de demissão,Liderança e gestão,,1600-1900,1500
+P014,Atendente de salão,Salão,G01,07/2021,02/2024,Pedido de demissão,Mudança ou motivo pessoal,,1600-1900,1500
+P015,Atendente de salão,Salão,G03,08/2020,12/2025,Pedido de demissão,Liderança e gestão,,1600-1900,
+P016,Atendente de salão,Salão,G01,05/2023,01/2025,Pedido de demissão,Mudança ou motivo pessoal,,1600-1900,1500
+P017,Atendente de salão,Salão,G02,03/2022,05/2024,Dispensa sem justa causa,Desempenho,,1600-1900,
+P018,Atendente de salão,Salão,G02,11/2023,,,,,1600-1900,
+P019,Atendente de salão,Salão,G03,10/2020,12/2024,Pedido de demissão,Liderança e gestão,,1600-1900,1500
+P020,Atendente de salão,Salão,G02,04/2020,03/2025,Dispensa sem justa causa,Desempenho,,1600-1900,1500
+P021,Atendente de salão,Salão,G01,12/2022,08/2024,Pedido de demissão,Liderança e gestão,,1600-1900,
+P022,Atendente de salão,Salão,G01,01/2022,07/2025,Pedido de demissão,Mudança ou motivo pessoal,,1600-1900,
+P023,Atendente de salão,Salão,G03,08/2023,10/2025,Dispensa sem justa causa,Desempenho,,1600-1900,
+P024,Atendente de salão,Salão,G01,03/2023,01/2024,Acordo,Desempenho,,1600-1900,1500
+P025,Cozinheiro(a),Cozinha,G04,02/2021,,,,,2000-2600,
+P026,Cozinheiro(a),Cozinha,G04,01/2022,01/2024,Pedido de demissão,Oportunidade externa,,2000-2600,1500
+P027,Cozinheiro(a),Cozinha,G05,07/2021,07/2024,Dispensa sem justa causa,Desempenho,,2000-2600,
+P028,Cozinheiro(a),Cozinha,G04,05/2021,,,,,2000-2600,
+P029,Cozinheiro(a),Cozinha,G04,11/2021,04/2025,Pedido de demissão,Salário e benefícios,,2000-2600,1500
+P030,Cozinheiro(a),Cozinha,G05,02/2020,,,,,2000-2600,
+P031,Cozinheiro(a),Cozinha,G05,04/2023,,,,,2000-2600,
+P032,Cozinheiro(a),Cozinha,G05,03/2020,,,,,2000-2600,
+P033,Cozinheiro(a),Cozinha,G05,03/2021,,,,,2000-2600,
+P034,Cozinheiro(a),Cozinha,G05,10/2023,09/2025,Pedido de demissão,Salário e benefícios,,2000-2600,1500
+P035,Cozinheiro(a),Cozinha,G04,02/2022,,,,,2000-2600,
+P036,Cozinheiro(a),Cozinha,G05,01/2023,08/2025,Pedido de demissão,Jornada e escala,,2000-2600,
+P037,Auxiliar de cozinha,Cozinha,G05,02/2021,,,,,1550-1800,
+P038,Auxiliar de cozinha,Cozinha,G05,07/2021,,,,,1550-1800,
+P039,Auxiliar de cozinha,Cozinha,G04,04/2021,,,,,1550-1800,
+P040,Auxiliar de cozinha,Cozinha,G05,06/2021,11/2024,Dispensa sem justa causa,Desempenho,,1550-1800,
+P041,Auxiliar de cozinha,Cozinha,G04,07/2023,07/2024,Dispensa sem justa causa,Desempenho,,1550-1800,
+P042,Auxiliar de cozinha,Cozinha,G04,05/2021,08/2025,Pedido de demissão,Salário e benefícios,,1550-1800,
+P043,Auxiliar de cozinha,Cozinha,G04,08/2021,,,,,1550-1800,
+P044,Auxiliar de cozinha,Cozinha,G04,02/2023,06/2025,Pedido de demissão,Mudança ou motivo pessoal,,1550-1800,1500
+P045,Auxiliar de cozinha,Cozinha,G05,06/2022,,,,,1550-1800,
+P046,Auxiliar de cozinha,Cozinha,G04,05/2022,12/2024,Pedido de demissão,Mudança ou motivo pessoal,,1550-1800,1500
+P047,Auxiliar de cozinha,Cozinha,G05,09/2021,,,,,1550-1800,
+P048,Auxiliar de cozinha,Cozinha,G05,06/2022,11/2024,Pedido de demissão,Liderança e gestão,,1550-1800,1500
+P049,Auxiliar de cozinha,Cozinha,G05,03/2022,,,,,1550-1800,
+P050,Auxiliar de cozinha,Cozinha,G05,03/2022,10/2024,Pedido de demissão,Jornada e escala,,1550-1800,1500
+P051,Auxiliar de cozinha,Cozinha,G05,10/2021,,,,,1550-1800,
+P052,Auxiliar de cozinha,Cozinha,G04,03/2020,02/2024,Dispensa sem justa causa,Desempenho,,1550-1800,
+P053,Caixa,Salão,G01,10/2021,,,,,1700-2000,
+P054,Caixa,Salão,G02,03/2022,,,,,1700-2000,
+P055,Caixa,Salão,G03,09/2020,10/2024,Dispensa sem justa causa,Desempenho,,1700-2000,
+P056,Caixa,Salão,G01,08/2023,10/2024,Pedido de demissão,Mudança ou motivo pessoal,,1700-2000,
+P057,Caixa,Salão,G02,12/2023,,,,,1700-2000,
+P058,Caixa,Salão,G03,04/2021,,,,,1700-2000,
+P059,Entregador(a),Delivery,G06,08/2023,09/2024,Dispensa sem justa causa,Desempenho,,1600-2100,1500
+P060,Entregador(a),Delivery,G06,05/2021,,,,,1600-2100,
+P061,Entregador(a),Delivery,G06,11/2021,10/2024,Pedido de demissão,Salário e benefícios,,1600-2100,1500
+P062,Entregador(a),Delivery,G06,06/2023,05/2024,Pedido de demissão,Mudança ou motivo pessoal,,1600-2100,1500
+P063,Entregador(a),Delivery,G06,08/2020,,,,,1600-2100,
+P064,Entregador(a),Delivery,G06,08/2020,,,,,1600-2100,
+P065,Entregador(a),Delivery,G06,01/2022,,,,,1600-2100,
+P066,Entregador(a),Delivery,G06,03/2020,,,,,1600-2100,
+P067,Líder de turno,Salão,G02,07/2021,02/2025,Pedido de demissão,Mudança ou motivo pessoal,,2600-3200,
+P068,Líder de turno,Salão,G01,05/2020,,,,,2600-3200,
+P069,Líder de turno,Salão,G03,09/2021,06/2024,Pedido de demissão,Liderança e gestão,,2600-3200,1500
+P070,Líder de turno,Salão,G02,03/2023,06/2024,Pedido de demissão,Salário e benefícios,,2600-3200,1500
+P071,Líder de turno,Salão,G03,10/2023,01/2025,Pedido de demissão,Liderança e gestão,,2600-3200,
+P072,Líder de turno,Salão,G03,04/2023,,,,,2600-3200,
+P073,Auxiliar administrativo,Administrativo,G07,08/2021,,,,,2000-2500,
+P074,Auxiliar administrativo,Administrativo,G07,09/2021,,,,,2000-2500,
+P075,Auxiliar administrativo,Administrativo,G07,10/2023,,,,,2000-2500,
+P076,Auxiliar administrativo,Administrativo,G07,06/2022,,,,,2000-2500,
+P077,Atendente de salão,Salão,G03,02/2024,09/2025,Pedido de demissão,Mudança ou motivo pessoal,,1600-1900,1500
+P078,Atendente de salão,Salão,G01,02/2024,07/2025,Dispensa sem justa causa,Não informado,,1600-1900,1500
+P079,Cozinheiro(a),Cozinha,G04,02/2024,,,,,2000-2600,
+P080,Atendente de salão,Salão,G03,03/2024,,,,,1600-1900,
+P081,Atendente de salão,Salão,G02,03/2024,09/2025,Pedido de demissão,Oportunidade externa,,1600-1900,1500
+P082,Atendente de salão,Salão,G03,03/2024,05/2025,Dispensa sem justa causa,Desempenho,,1600-1900,1500
+P083,Atendente de salão,Salão,G01,03/2024,10/2024,Dispensa sem justa causa,Desempenho,,1600-1900,1500
+P084,Auxiliar de cozinha,Cozinha,G04,03/2024,05/2024,Dispensa sem justa causa,Desempenho,,1550-1800,1500
+P085,Atendente de salão,Salão,G03,05/2024,06/2025,Pedido de demissão,Jornada e escala,,1600-1900,1500
+P086,Atendente de salão,Salão,G02,06/2024,04/2025,Dispensa sem justa causa,Não informado,,1600-1900,1500
+P087,Entregador(a),Delivery,G06,06/2024,07/2024,Pedido de demissão,Salário e benefícios,,1600-2100,1500
+P088,Auxiliar de cozinha,Cozinha,G04,06/2024,07/2024,Pedido de demissão,Salário e benefícios,,1550-1800,
+P089,Líder de turno,Salão,G03,07/2024,,,,,2600-3200,
+P090,Líder de turno,Salão,G02,07/2024,05/2025,Dispensa sem justa causa,Não informado,,2600-3200,1500
+P091,Cozinheiro(a),Cozinha,G05,08/2024,09/2024,Dispensa sem justa causa,Não informado,,2000-2600,
+P092,Auxiliar de cozinha,Cozinha,G04,08/2024,10/2024,Acordo,Desempenho,,1550-1800,
+P093,Entregador(a),Delivery,G06,08/2024,,,,,1600-2100,
+P094,Auxiliar de cozinha,Cozinha,G04,08/2024,,,,,1550-1800,
+P095,Atendente de salão,Salão,G01,09/2024,,,,,1600-1900,
+P096,Atendente de salão,Salão,G01,10/2024,,,,,1600-1900,
+P097,Entregador(a),Delivery,G06,10/2024,12/2025,Dispensa sem justa causa,Desempenho,,1600-2100,1500
+P098,Cozinheiro(a),Cozinha,G05,10/2024,,,,,2000-2600,
+P099,Auxiliar de cozinha,Cozinha,G05,11/2024,06/2025,Dispensa sem justa causa,Não informado,,1550-1800,
+P100,Caixa,Salão,G03,11/2024,10/2025,Pedido de demissão,Liderança e gestão,,1700-2000,1500
+P101,Caixa,Salão,G01,11/2024,02/2025,Dispensa sem justa causa,Não informado,,1700-2000,
+P102,Entregador(a),Delivery,G06,11/2024,,,,,1600-2100,
+P103,Atendente de salão,Salão,G01,11/2024,,,,,1600-1900,
+P104,Auxiliar de cozinha,Cozinha,G04,11/2024,12/2024,Dispensa sem justa causa,Desempenho,,1550-1800,1500
+P105,Atendente de salão,Salão,G03,12/2024,12/2025,Acordo,Desempenho,,1600-1900,1500
+P106,Auxiliar de cozinha,Cozinha,G05,12/2024,02/2025,Pedido de demissão,Oportunidade externa,,1550-1800,1500
+P107,Auxiliar de cozinha,Cozinha,G05,12/2024,,,,,1550-1800,
+P108,Atendente de salão,Salão,G03,01/2025,02/2025,Pedido de demissão,Oportunidade externa,,1600-1900,1500
+P109,Auxiliar de cozinha,Cozinha,G04,01/2025,,,,,1550-1800,
+P110,Auxiliar de cozinha,Cozinha,G04,01/2025,02/2025,Dispensa sem justa causa,Desempenho,,1550-1800,1500
+P111,Atendente de salão,Salão,G03,02/2025,,,,,1600-1900,
+P112,Atendente de salão,Salão,G01,02/2025,,,,,1600-1900,
+P113,Líder de turno,Salão,G03,02/2025,12/2025,Dispensa sem justa causa,Desempenho,,2600-3200,1500
+P114,Líder de turno,Salão,G02,03/2025,,,,,2600-3200,
+P115,Caixa,Salão,G01,03/2025,,,,,1700-2000,
+P116,Auxiliar de cozinha,Cozinha,G05,03/2025,,,,,1550-1800,
+P117,Atendente de salão,Salão,G03,03/2025,,,,,1600-1900,
+P118,Auxiliar de cozinha,Cozinha,G04,03/2025,,,,,1550-1800,
+P119,Atendente de salão,Salão,G02,04/2025,,,,,1600-1900,
+P120,Cozinheiro(a),Cozinha,G04,05/2025,,,,,2000-2600,
+P121,Atendente de salão,Salão,G02,05/2025,,,,,1600-1900,
+P122,Atendente de salão,Salão,G03,06/2025,,,,,1600-1900,
+P123,Líder de turno,Salão,G02,06/2025,07/2025,Pedido de demissão,Salário e benefícios,,2600-3200,1500
+P124,Auxiliar de cozinha,Cozinha,G04,07/2025,,,,,1550-1800,
+P125,Atendente de salão,Salão,G03,07/2025,,,,,1600-1900,
+P126,Auxiliar de cozinha,Cozinha,G05,07/2025,,,,,1550-1800,
+P127,Atendente de salão,Salão,G03,08/2025,,,,,1600-1900,
+P128,Atendente de salão,Salão,G01,08/2025,,,,,1600-1900,
+P129,Atendente de salão,Salão,G01,08/2025,,,,,1600-1900,
+P130,Líder de turno,Salão,G02,08/2025,,,,,2600-3200,
+P131,Cozinheiro(a),Cozinha,G05,09/2025,,,,,2000-2600,
+P132,Auxiliar de cozinha,Cozinha,G04,09/2025,,,,,1550-1800,
+P133,Cozinheiro(a),Cozinha,G05,10/2025,,,,,2000-2600,
+P134,Atendente de salão,Salão,G03,10/2025,,,,,1600-1900,
+P135,Atendente de salão,Salão,G02,10/2025,,,,,1600-1900,
+P136,Atendente de salão,Salão,G03,11/2025,12/2025,Dispensa sem justa causa,Desempenho,,1600-1900,1500
+P137,Caixa,Salão,G03,11/2025,,,,,1700-2000,
